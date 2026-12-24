@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_stamp" />
+  <EntityRelationship Name="business_unit_ya_userstamp" />
+  <EntityRelationship Name="lk_ya_stamp_createdby" />
+  <EntityRelationship Name="lk_ya_stamp_modifiedby" />
+  <EntityRelationship Name="lk_ya_userstamp_createdby" />
+  <EntityRelationship Name="lk_ya_userstamp_modifiedby" />
+  <EntityRelationship Name="owner_ya_stamp" />
+  <EntityRelationship Name="owner_ya_userstamp" />
+  <EntityRelationship Name="team_ya_stamp" />
+  <EntityRelationship Name="team_ya_userstamp" />
+  <EntityRelationship Name="user_ya_stamp" />
+  <EntityRelationship Name="user_ya_userstamp" />
+  <EntityRelationship Name="ya_UserStamp_ya_Stamp_ya_Stamp" />
+</EntityRelationships>
